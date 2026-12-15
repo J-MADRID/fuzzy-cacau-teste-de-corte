@@ -1,0 +1,13 @@
+# imagens do dataset (baixar do site oficial; ver README)
+data/
+# resultados gerados
+dados/resultados.csv
+rasgos_*.csv
+*.png
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+cacau_fuzzy/

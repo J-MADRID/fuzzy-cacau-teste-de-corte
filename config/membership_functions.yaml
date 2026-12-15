@@ -1,0 +1,35 @@
+IC:
+  ARD:
+    type: shoulder_left
+    params: [2.0, 4.0]
+  VIO:
+    type: triangular
+    params: [2.0, 5.0, 8.0]
+  MAR:
+    type: shoulder_right
+    params: [6.0, 8.0]
+
+GC:
+  BX:
+    type: shoulder_left
+    params: [6.0, 10.0]        # 1.0 para GC <= 6, 0 para GC >= 10
+  MD:
+    type: triangular
+    params: [7.0, 11.0, 15.0]  # pico en GC = 11
+  AT:
+    type: shoulder_right
+    params: [13.0, 18.0]       # 0 para GC <= 13, 1.0 para GC >= 18
+
+IQF:
+  IN:
+    type: shoulder_left
+    params: [15.0, 30.0]
+  RG:
+    type: triangular
+    params: [20.0, 40.0, 60.0]
+  BM:
+    type: triangular
+    params: [50.0, 70.0, 90.0]
+  EX:
+    type: shoulder_right
+    params: [80.0, 90.0]

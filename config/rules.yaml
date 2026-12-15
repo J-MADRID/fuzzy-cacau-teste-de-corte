@@ -1,0 +1,27 @@
+- id: R1
+  antecedents: {IC: ARD, GC: BX}
+  consequent: IN
+- id: R2
+  antecedents: {IC: ARD, GC: MD}
+  consequent: IN
+- id: R3
+  antecedents: {IC: ARD, GC: AT}
+  consequent: RG
+- id: R4
+  antecedents: {IC: VIO, GC: BX}
+  consequent: IN
+- id: R5
+  antecedents: {IC: VIO, GC: MD}
+  consequent: RG
+- id: R6
+  antecedents: {IC: VIO, GC: AT}
+  consequent: BM
+- id: R7
+  antecedents: {IC: MAR, GC: BX}
+  consequent: RG
+- id: R8
+  antecedents: {IC: MAR, GC: MD}
+  consequent: BM
+- id: R9
+  antecedents: {IC: MAR, GC: AT}
+  consequent: EX
